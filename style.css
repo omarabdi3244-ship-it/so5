@@ -1,0 +1,414 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.header-top{
+    background-color: #1d17d6;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    align-items: center;
+
+}
+.header-top-left{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    
+}
+.header-top-right i{
+   font-size: 25px;
+    
+}
+.header-top-loc{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.header-top-Gem{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.header-top-whats{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+/* header section */
+
+ header{
+    background-color: aliceblue;
+    width: 1200px;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    align-items: center;
+    margin-left: 180px;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.logo i{
+   font-size: 25px; 
+}
+.logo h2{
+   font-size: 25px; 
+   font-weight: 600;
+}
+header ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+header ul li:hover{
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    color: #3c6467;
+}
+
+.header-left{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.header-left button{
+    background-color: #001aaa;
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    margin-left: 30px;
+
+} 
+
+/* Hero section */
+
+.hero-section{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    margin-right: 75px;
+    margin-left: 75px;
+
+}
+.bg{
+    background-color: #FFC567;
+    width: 497px;
+    height: 447px;
+    border-radius: 20px;
+    position: relative;
+
+}
+.doc-img img{
+    width: 400px;
+    height: 447px;
+    position: absolute;
+    bottom: 0px;
+    left: 50px;
+}
+.hero-right p{
+    color: #00A0AA;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.hero-right h2{
+    font-size: 70px;
+    font-weight: 700;
+    margin-top: 90px;
+    margin-bottom: 30px;
+}
+.hero-right button{
+    background-color: #002daa;
+    color: white;
+    width: 110px;
+    height: 37px;
+    border-radius: 5px;
+    border: none;
+
+} 
+
+/* Section 3 */
+
+.choose-sec {
+  margin-top: 500px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.choose-left {
+  margin-left: 250px;
+  margin-top: -20px;
+}
+
+.bg2 {
+  background-color: #ffc567;
+  width: 400px;
+  height: 200px;
+  position: relative;
+  bottom: 0px;
+  border-radius: 20px;
+}
+.drs-img img {
+  width: 380px;
+  height: 400px;
+  position: absolute;
+  top: -200px; 
+  bottom: 0px;
+}
+
+/* left */
+
+.choose-right {
+  margin-top: -70px;
+
+  margin-right: 250px;
+}
+
+.choose-right h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.line {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.line i {
+  font-size: 20px;
+  color: #001aaa;
+}
+.line p {
+  font-size: 18px;
+}
+/* Bottom */
+ .bottom-text {
+  margin-top: 50px;
+  margin-left: 330px;
+  margin-bottom: 50px;
+}
+.bottom-text h2 {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+.bottom-text p {
+  width: 700px;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.bottom-text button {
+  background-color: #101ca5;
+  color: white;
+  width: 150px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+} 
+.title {
+  margin-top: 50px;
+  margin-left: 330px;
+  margin-right: 240px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+
+  margin-bottom: 100px;
+}
+.title p {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #0000aa;
+  font-weight: bold;
+}
+
+.btn button {
+  background-color: #0003aa;
+  color: white;
+  width: 110px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+  position: absolute;
+  bottom: 0px;
+} 
+
+/* Boxes */
+
+.all{
+    display: flex;
+    gap: 40PX;
+    margin-top: 50px;
+    margin-left: 330px;
+}
+
+.box {
+  background-color: rgb(215, 214, 214);
+  width: 512px;
+  height: 229px;
+  border-radius: 8px;
+  position: relative;
+}
+.box p {
+  width: 400px;
+  margin-top: 20px;
+  margin-left: 40px;
+  text-align: left;
+}
+
+.box-title {
+  display: flex;
+  gap: 10px;
+}
+.box-title i {
+    font-size: 33px;
+  color: #000eaa;
+  margin-top: 50px;
+  margin-left: 40px;
+}
+.box-title h4 {
+  font-size: 30px;
+  margin-top: 50px;
+}
+.box button{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    width: 40px;
+    height: 30px;
+    text-align: center;
+    border-radius: 0px 0px 8px 0px ;
+    border: 1px solid  gray;
+    background-color: white;
+}  
+
+.form{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 90px;
+  margin-bottom: 50px;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+
+.form-left .p{
+  font-size: 18px;
+  font-weight: bold;
+  color: #000eaa;
+  margin-bottom: 10px;
+
+}
+.form-left h2{
+  font-size: 40px;
+  font-weight: 700px;
+  margin-bottom: 20px;
+
+}
+.form-left p{
+  font-size: 16px;
+  color: gray;
+  width: 350px;
+  margin-bottom: 40px;
+}
+.form-Gem{
+  display: flex;
+  gap: 10px;
+  color: #0006aa;
+}
+.form-whats{
+  display: flex;
+  gap: 10px;
+  color: #0300aa;
+}
+
+.form-right{
+  background-color: aliceblue;
+  width: 330px;
+  height: 300px;
+  border-radius: 10px;
+}
+
+.form-right form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  padding-top: 20px;
+}
+.form-right input{
+ width: 280px;
+ height: 30px;
+ border-radius: 5px;
+ border: 1px solid rgb(183, 183, 183);
+ padding-left: 10px;
+}
+
+.submit{
+  background-color: #1c00aa;
+  color: white;
+
+}
+
+/* footer */
+
+footer{
+  display: flex;
+  justify-content: space-around;
+  background-color: #2119b5;
+  color: white;
+  padding-left: 70px;
+  padding-right: 70px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.foot-left{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.foot-left .logo{
+  margin-bottom: 30px;
+}
+.foot-left button{
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  width: 150px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+.foot-right{
+  display: flex;
+  gap: 70px;
+
+}
+
+
+
+.foot-right ul{
+  list-style: none;
+}
+.foot-right ul h5{
+  font-size: 20px;
+  font-weight: 400px;
+  margin-bottom: 10px;
+}
+.foot-right ul li {
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: lighter;
+}
